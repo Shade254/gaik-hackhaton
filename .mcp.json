@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "gaik": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "gaik[mcp]==0.12.0",
+        "gaik-mcp",
+        "--root",
+        ".",
+        "--env-file",
+        ".env"
+      ],
+      "env": {}
+    }
+  }
+}
